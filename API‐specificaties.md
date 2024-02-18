@@ -1,1 +1,1 @@
-placeholder
+Hier komt een beschrijving van de REST-API.
