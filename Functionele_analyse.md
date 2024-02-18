@@ -1,3 +1,3 @@
 # Functionele analyse
 
-Hier kan gewerkt worden aan de functionele domeinanalyse.
+Hier kan de functionele domeinanalyse komen.
