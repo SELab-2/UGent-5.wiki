@@ -1,6 +1,6 @@
 ### [Home](./Home)
 
-#### [Functionele beschrijving](./Functionele_beschrijving)
+#### [Functionele analyse](./Functionele_analyse)
 
 #### Back end
 
