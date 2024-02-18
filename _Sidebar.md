@@ -1,9 +1,9 @@
 (voeg hier zeker zelf pagina's aan toe)
 
-### [Home](./Home)
+## [Home](./Home)
 
-#### [Functionele analyse](./Functionele_analyse)
+### [Functionele analyse](./Functionele_analyse)
 
-#### [API](./API‐specificaties)
+### [API](./API‐specificaties)
 
-#### [Gebruiksaanwijzing](./Gebruiksaanwijzing)
+### [Gebruiksaanwijzing](./Gebruiksaanwijzing)
