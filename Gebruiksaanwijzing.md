@@ -1,0 +1,1 @@
+Hier komt een handleiding voor gebruikers van de applicatie.
