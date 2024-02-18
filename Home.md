@@ -1,1 +1,1 @@
-Welcome to the UGent-5 wiki!
+Welkom in de UGent-5 wiki!
