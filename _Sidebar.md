@@ -1,4 +1,4 @@
-### [Home](./Home)
+### [Home](./Homepagina)
 
 #### [Functionele analyse](./Functionele_analyse)
 
