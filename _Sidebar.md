@@ -4,7 +4,7 @@
 
 #### Back end
 
-- [Voorbeeldpagina](./Voorbeeldpagina)
+- [API](./API-specificaties)
 
 #### Front end
 
