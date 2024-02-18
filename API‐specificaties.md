@@ -1,1 +1,1 @@
-Hier komt een beschrijving van de REST-API.
+Hier komt een handleiding van de REST-API.
