@@ -4,8 +4,6 @@
 
 #### [Functionele analyse](./Functionele_analyse)
 
-#### Back end
-
-- [API](./API‐specificaties)
+#### [API](./API‐specificaties)
 
 #### [Gebruiksaanwijzing](./Gebruiksaanwijzing)
