@@ -8,6 +8,4 @@
 
 - [API](./API‐specificaties)
 
-#### Front end
-
-- [Voorbeeldpagina](./Voorbeeldpagina)
+#### [Gebruiksaanwijzing](./Gebruiksaanwijzing)
