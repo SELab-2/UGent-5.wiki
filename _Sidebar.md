@@ -1,4 +1,4 @@
-(voeg hier zeker zelf pagina's aan toe)
+(voeg hier gerust pagina's aan toe)
 
 ## [Home](./Home)
 
