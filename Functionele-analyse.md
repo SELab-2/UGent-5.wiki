@@ -37,19 +37,21 @@ De webapplicatie is een platform waarop studenten indieningen kunnen doen voor p
  - soorten gebruikers
     - lesgevers
     - studenten
- - gebruiker kan admin rechten hebben
+    - admin
+      - kan lesgevers aanduiden (eventueel automatisch)
 
 ### Lesgever
  - projecten beheren
-    - projecten aanmaken
+    - projecten aanmaken (naam, vak, optionele deadline)
+    - medelesgevers aanstellen
     - studenten toekennen aan project
-    - ...
- - overzicht van status ingediende projecten
+    - zichtbaarheid beheren
+ - overzicht van status ingediende projecten opvragen
  - downloaden projecten + status
 
 
 ### Student
- - projectoplossing indienen
+ - onbeperkt indienen op zichtbare projecten
  - zeker zijn dat wat ingediend is aan basisvereisten voldoet
 
 ## Automatische controle
