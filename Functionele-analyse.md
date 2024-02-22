@@ -23,5 +23,49 @@ Project -- Indiening
 @enduml
 ```
 -->
-## Conceptendiagram:
+## Conceptendiagram
 ![concepten](https://github.com/SELab-2/UGent-5/assets/55666730/2e9bdf35-e89d-4f32-9d1b-c928a4f7cbea)
+
+## Algemeen
+
+De webapplicatie is een platform waarop studenten indieningen kunnen doen voor projecten. Gebruiksvriendelijkheid voor lesgever en student staat centraal.
+
+## Gebruikers
+ - moeten kunnen aanmelden
+    - met microsoftaccount
+    - met CAS
+ - soorten gebruikers
+    - lesgevers
+    - studenten
+ - gebruiker kan admin rechten hebben
+
+### Lesgever
+ - projecten beheren
+    - projecten aanmaken
+    - studenten toekennen aan project
+    - ...
+ - overzicht van status ingediende projecten
+ - downloaden projecten + status
+
+
+### Student
+ - projectoplossing indienen
+ - zeker zijn dat wat ingediend is aan basisvereisten voldoet
+
+## Automatische controle
+ - basisvereisten controleren
+   - vereiste bestandsextenties
+   - uitgesloten extenties in zip-bestanden
+ - script uitvoeren in dockerfile
+   - uitvoeren van testen
+   - compileren van code
+   - gegenereerde artifacts als download aanbieden
+
+## Nice to haves
+ - samenwerken in groepen
+   - een indiening per groep
+   - alle groepsleden kunnen oplossing zien
+ - koppeling met Ufora
+   - doorgeven punten
+   - ingeschreven studenten ophalen
+   - ...
