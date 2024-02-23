@@ -29,8 +29,7 @@ Project -- Indiening
 De webapplicatie is een platform waarop studenten indieningen kunnen doen voor projecten. Gebruiksvriendelijkheid voor lesgever en student staat centraal.
 
 ## Conceptendiagram
-![concepten](https://github.com/SELab-2/UGent-5/assets/55666730/2e9bdf35-e89d-4f32-9d1b-c928a4f7cbea)
-
+![concepten](https://github.com/SELab-2/UGent-5/assets/55666730/07fe9409-5bed-4ae0-b42a-4e941dc1b83a)
 
 ## Gebruikers
  - moeten kunnen aanmelden met CAS
