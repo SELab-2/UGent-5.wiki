@@ -33,9 +33,7 @@ De webapplicatie is een platform waarop studenten indieningen kunnen doen voor p
 
 
 ## Gebruikers
- - moeten kunnen aanmelden
-    - met microsoftaccount
-    - met CAS
+ - moeten kunnen aanmelden met CAS
  - soorten gebruikers
     - lesgevers
     - studenten
