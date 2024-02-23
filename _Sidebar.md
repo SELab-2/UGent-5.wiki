@@ -2,7 +2,7 @@
 
 ## [Home](./Home)
 
-### [Functionele analyse](./Functionele-analyse)
+### [Functionele beschrijving](./Functionele-beschrijving)
 
 ### [API](./API‐specificaties)
 
