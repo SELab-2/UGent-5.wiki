@@ -62,6 +62,10 @@ De webapplicatie is een platform waarop studenten indieningen kunnen doen voor p
    - compileren van code
    - gegenereerde artifacts als download aanbieden
 
+## Overige specificaties
+ - ondersteuning voor engels en nederlands
+
+
 ## Nice to haves
  - samenwerken in groepen
    - een indiening per groep
