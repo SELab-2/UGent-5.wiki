@@ -1,6 +1,6 @@
 ## [Home](./Home)
 
-### [Gebruikte technologieën](./Technologieen)
+### [Gebruikte technologieën](./Gebruikte-technologieën)
 
 ### [Functionele beschrijving](./Functionele-beschrijving)
 
