@@ -1,9 +1,11 @@
 Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliotheken.
 
+## Databank
+ - databankbeheersysteem: [PostgreSQL](https://www.postgresql.org/)
+
 ## Backend
 
  - backend framework: [FastAPI](https://fastapi.tiangolo.com/)
- - databankbeheersysteem: [PostgreSQL](https://www.postgresql.org/)
  - interface met databank: [SQLAlchemy](https://www.sqlalchemy.org/) + [Pydantic](https://github.com/pydantic/pydantic)
  - testframework: [pytest](https://github.com/pytest-dev/pytest)
 
