@@ -1,6 +1,6 @@
-(voeg hier gerust pagina's aan toe)
-
 ## [Home](./Home)
+
+### [Gebruikte technologieën](./Technologieen)
 
 ### [Functionele beschrijving](./Functionele-beschrijving)
 
