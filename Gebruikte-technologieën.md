@@ -2,6 +2,10 @@ Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliot
 
 ## Backend
 
- - Databankbeheersysteem: [PostgreSQL](https://www.postgresql.org/)
- - Backend framework: [FastAPI](https://fastapi.tiangolo.com/)
- - Interface met databank: [SQLAlchemy](https://www.sqlalchemy.org/) + [Pydantic](https://github.com/pydantic/pydantic)
+ - backend framework: [FastAPI](https://fastapi.tiangolo.com/)
+ - databankbeheersysteem: [PostgreSQL](https://www.postgresql.org/)
+ - interface met databank: [SQLAlchemy](https://www.sqlalchemy.org/) + [Pydantic](https://github.com/pydantic/pydantic)
+ - testframework: [pytest](https://github.com/pytest-dev/pytest)
+
+## Frontend
+ - Frontend framework: [Vue.js](https://vuejs.org/) + [TypeScript](https://www.typescriptlang.org/)
