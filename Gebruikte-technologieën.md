@@ -7,7 +7,7 @@ Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliot
 
  - backend framework: [FastAPI](https://fastapi.tiangolo.com/)
  - interface met databank: [SQLAlchemy](https://www.sqlalchemy.org/) + [Pydantic](https://github.com/pydantic/pydantic)
- - testframework: [pytest](https://github.com/pytest-dev/pytest)
+ - test framework: [pytest](https://github.com/pytest-dev/pytest)
 
 ## Frontend
- - Frontend framework: [Vue.js](https://vuejs.org/) + [TypeScript](https://www.typescriptlang.org/)
+ - frontend framework: [Vue.js](https://vuejs.org/) + [TypeScript](https://www.typescriptlang.org/)
