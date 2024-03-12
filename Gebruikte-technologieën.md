@@ -8,7 +8,7 @@ Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliot
 
  - backend framework: [FastAPI](https://fastapi.tiangolo.com/)
  - interface met databank: [SQLAlchemy](https://www.sqlalchemy.org/)
- - JSON validation: [Pydantic](https://github.com/pydantic/pydantic)
+ - JSON-validatie: [Pydantic](https://github.com/pydantic/pydantic)
  - test framework: [pytest](https://github.com/pytest-dev/pytest)
 
 ## Frontend
