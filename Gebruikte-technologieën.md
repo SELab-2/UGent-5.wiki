@@ -11,3 +11,5 @@ Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliot
 
 ## Frontend
  - frontend framework: [Vue.js](https://vuejs.org/) + [TypeScript](https://www.typescriptlang.org/)
+ - test framework: [Vitest](https://vitest.dev/)
+
