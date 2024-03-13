@@ -1,1 +1,1 @@
-De documentatie van de REST-API kan je raadplegen via https://sel2-5.ugent.be/docs.
+De documentatie van de REST-API kan je raadplegen via https://sel2-5.ugent.be/api/docs.
