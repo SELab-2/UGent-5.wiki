@@ -12,7 +12,7 @@ Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliot
  - Test framework: [pytest](https://github.com/pytest-dev/pytest)
 
 ## Frontend
- - Frontend framework: [Vue.js](https://vuejs.org/)(Composition API) + [TypeScript](https://www.typescriptlang.org/)
+ - Frontend framework: [Vue.js](https://vuejs.org/) (Composition API) + [TypeScript](https://www.typescriptlang.org/)
  - Component library: [Vuetify](https://dev.vuetifyjs.com/en/)
  - Test framework: [Vitest](https://vitest.dev/)
 
