@@ -2,7 +2,7 @@ Deze pagina bevat een overzicht van de gebruikte software, frameworks en bibliot
 
 ## Databank
  - Databankbeheersysteem: [PostgreSQL](https://www.postgresql.org/)
- - Databankschema: is [hier](https://drawsql.app/teams/groep5/diagrams/project) te vinden, maar we stappen over naar [alembic](https://github.com/sqlalchemy/alembic) dat het schema automatisch genereert uit de Python code.
+ - Databankmigratie: [alembic](https://github.com/sqlalchemy/alembic).
 
 ## Backend
 
