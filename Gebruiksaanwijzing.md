@@ -6,7 +6,7 @@
 
 Als er extra checks moeten uitgevoerd worden om een indiening van een student te aanvaarden, kan je als lesgever automatische tests laten lopen wanneer een indiening gemaakt wordt. Deze tests zullen runnen in een [Docker](https://docs.docker.com/) container op onze server.
 
-We voorzien hiervoor twee mogelijkheden: tests met de [standaard Docker image]() of met een [eigen Docker image]().
+We voorzien hiervoor twee mogelijkheden: tests met de [standaard Docker image](#standaard-image) of met een [eigen Docker image](#eigen-image).
 
 ## Welke methode gebruik ik best?
 
@@ -15,7 +15,7 @@ In de standaard image zijn verschillende tools en programma's voorzien. Een lijs
 Als je voor het uitvoeren van de testscripts bijkomende programma's nodig hebt, kan je een eigen image laten bouwen op onze server met behulp van een [Dockerfile](https://docs.docker.com/reference/dockerfile/). Gebruik deze methode wanneer de voorziene tools van de standaard image ontoereikend zijn.
 
 > [!IMPORTANT]
-> Installeer nooit programma's in een testscript. Dit zal namelijk elke keer opnieuw gebeuren wanneer het script wordt uitgevoerd. Installeer nodige tools in de Dockerfile. Een minimaal voorbeeld kan je [hier]() vinden.
+> Installeer nooit programma's in een testscript. Dit zal namelijk elke keer opnieuw gebeuren wanneer het script wordt uitgevoerd. Installeer nodige tools in de Dockerfile. Een minimaal voorbeeld kan je [hier](#eigen-image-1) vinden.
 
 ## Standaard image
 
