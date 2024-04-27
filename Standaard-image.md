@@ -1,0 +1,1 @@
+De volgende programma's en tools zijn beschikbaar in de standaard Docker image:
