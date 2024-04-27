@@ -5,3 +5,5 @@
 ### [API](./API‐specificaties)
 
 ### [Gebruiksaanwijzing](./Gebruiksaanwijzing)
+
+### [Standaard Docker image](./Standaard-image)
