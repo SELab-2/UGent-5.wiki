@@ -37,3 +37,136 @@ De standaard image zal de testscripts kopiëren naar de homedirectory van de con
 └── test.py
 ```
 
+## Eigen image
+
+Om een eigen image te bouwen, volstaat het om een bestand genaamd `Dockerfile` bij te voegen bij de andere testscripts. Deze image zal op onze server gebouwd worden met een commando ruwweg equivalent aan:
+
+```bash
+docker build .
+```
+
+waarbij alle geüploade bestanden zich in de huidige directory bevinden.
+
+## Programming interface
+
+### Omgevingsvariabelen
+
+Bij het uivoeren van de tests kan je de volgende omgevingsvariabelen gebruiken:
+
+- `$CORRECT`: Een pad naar het tekstbestand waarnaartoe geslaagde testresultaten geschreven worden.
+- `$FAILED`: Een pad naar het tekstbestand waarnaartoe gefaalde testresultaten geschreven worden.
+- `$EXIT_TEST_FAILED`: Een unieke exit code die je gebruikt om aan te geven dat de tests mislukt zijn.
+- `$ARTIFACT_DIR`: De directory waar gegenereerde artifacts naartoe kunnen geschreven worden als ze beschikbaar moeten gesteld worden na afloop van de automatische tests.
+- `$SUBMISSION_DIR`: De directory waar de indiening van de student geïnstalleerd wordt. Bij de standaard image wordt deze directory automatisch gekopiëerd naar de homedirectory.
+- `$TESTS_DIR`: De directory waar de automatische tests geïnstalleerd worden. Bij de standaard image wordt de inhoud van deze directory automatisch gekopiëerd naar de homedirectory.
+
+### Feedback geven
+
+Je kan aangeven dat een test geslaagd is door een lijn te schrijven naar het bestand `$CORRECT`, en dat een test niet geslaagd is door een lijn te schrijven naar `$FAILED`. De inhoud van deze bestanden wordt na het uivoeren van de container uitgelezen en opgeslagen in onze databank. Deze bestanden hebben geen invloed op de status van de indiening.
+
+Deze bestanden gebruik je bijvoorbeeld zo:
+
+```bash
+# run first test...
+echo "First test failed" >> "$FAILED"
+# run second test...
+echo "Second test succeeded" >> "$CORRECT"
+```
+
+of in python:
+
+```python
+import os
+
+with open(os.environ['CORRECT'], 'w') as correct:
+    # run first test...
+    correct.write("Eerste test geslaagd\n")
+```
+
+> [!IMPORTANT]
+> Testresultaten worden gescheiden door newlines, vergeet ze niet.
+
+De uiteindelijke status van een indiening hangt enkel af van de exit code van de container. Bij een exit `0` wordt de indiening aanvaard. Een exit `$EXIT_TEST_FAILED` geeft aan dat de indiening geweigerd werd. Alle andere exit codes worden geïnterpreteerd als een crash.
+
+Het is dus de verantwoordelijkheid van de lesgever om te programmeren welke voorwaarden moeten voldaan zijn om een indiening te accepteren.
+
+### Artifacts
+
+Bestanden die naar `$ARTIFACT_DIR` geschreven worden, worden na afloop van de container beschikbaar gesteld voor studenten en lesgevers om te downloaden.
+
+### Zipbestanden
+
+Het is mogelijk om een directorystructuur van testscripts te uploaden als zipbestand. Dit wordt automatisch uitgepakt.
+
+Eventuele zipbestanden die ingediend worden door studenten worden niet uitgepakt. Het is de verantwoordelijkheid van de lesgever om ze uit te pakken in de Docker container.
+
+## Voorbeelden
+
+### Standaard image
+
+Een voorbeeld waarbij de lesgever een testscript in python uploadt.
+
+```bash
+# run
+python test.py
+```
+
+Dit script gaat ervan uit dat de student een bestand `submission.py` indient.
+
+```python
+# test.py
+import os
+
+from submission.submission import questionable_code
+
+correct_path = os.environ['CORRECT']
+failed_path = os.environ['FAILED']
+failed = False
+
+with open(correct_path, 'w') as correct, open(failed_path, 'w') as failed:
+    result = questionable_code()
+
+    if is_correct(result):
+        correct.write("Test succeeded.\n")
+    else:
+        failed.write("Test failed.\n")
+        failed = True
+
+if failed:
+    exit(int(os.environ['EXIT_TEST_FAILED']))
+```
+
+### Eigen image
+
+```Dockerfile
+# Dockerfile
+FROM python:3
+
+WORKDIR /home/runner
+
+COPY entrypoint .
+
+RUN useradd -m runner
+RUN chown -R runner:runner /home/runner/
+
+# install unavailable python module
+RUN pip install --no-cache-dir --upgrade obscure_python_module
+
+ENTRYPOINT ["/home/runner/entrypoint"]
+```
+
+```bash
+# entrypoint
+#!/bin/sh
+cp -R "$TESTS_DIR"/* "$PWD"
+cp -R "$SUBMISSION_DIR" "$PWD"
+chmod a+wx "$ARTIFACT_DIR"
+chmod a+wx "$CORRECT"
+chmod a+wx "$FAILED"
+su runner -c 'python test.py'
+```
+
+```python
+# test.py
+...
+```
