@@ -54,7 +54,7 @@ waarbij alle geüploade bestanden zich in `.` bevinden.
 Bij het uivoeren van de tests kan je de volgende omgevingsvariabelen gebruiken:
 
 - `$CORRECT`: Een pad naar het tekstbestand voor geslaagde testresultaten.
-- `$FAILED`: Een pad naar het tekstbestand waarnaarvoortoe gefaalde.
+- `$FAILED`: Een pad naar het tekstbestand voor gefaalde testresultaten.
 - `$EXIT_TEST_FAILED`: Een unieke exit code die je gebruikt om aan te geven dat de tests mislukt zijn.
 - `$ARTIFACT_DIR`: De directory waar gegenereerde artifacts naartoe kunnen geschreven worden als ze beschikbaar moeten gesteld worden na afloop van de automatische tests.
 - `$SUBMISSION_DIR`: De directory waar de indiening van de student geïnstalleerd wordt. Bij de standaard image wordt deze directory automatisch gekopiëerd naar de homedirectory.
