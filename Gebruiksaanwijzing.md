@@ -8,7 +8,7 @@ Als er extra checks moeten uitgevoerd worden om een indiening van een student te
 
 We voorzien hiervoor twee mogelijkheden: tests met de [standaard Docker image](#standaard-image) of met een [eigen Docker image](#eigen-image).
 
-## Welke methode gebruik ik best?
+#### Welke methode gebruik ik best?
 
 In de standaard image zijn verschillende tools en programma's voorzien. Een lijst daarvan vind je [hier](). Je uploadt een of meerdere scripts die elke keer uitgevoerd zullen worden in een container van deze image wanneer een indiening gemaakt wordt. We raden aan om deze methode te gebruiken indien mogelijk.
 
@@ -49,18 +49,18 @@ waarbij alle geüploade bestanden zich in de huidige directory bevinden.
 
 ## Programming interface
 
-### Omgevingsvariabelen
+#### Omgevingsvariabelen
 
 Bij het uivoeren van de tests kan je de volgende omgevingsvariabelen gebruiken:
 
-- `$CORRECT`: Een pad naar het tekstbestand waarnaartoe geslaagde testresultaten geschreven worden.
-- `$FAILED`: Een pad naar het tekstbestand waarnaartoe gefaalde testresultaten geschreven worden.
+- `$CORRECT`: Een pad naar het tekstbestand voor geslaagde testresultaten.
+- `$FAILED`: Een pad naar het tekstbestand waarnaarvoortoe gefaalde.
 - `$EXIT_TEST_FAILED`: Een unieke exit code die je gebruikt om aan te geven dat de tests mislukt zijn.
 - `$ARTIFACT_DIR`: De directory waar gegenereerde artifacts naartoe kunnen geschreven worden als ze beschikbaar moeten gesteld worden na afloop van de automatische tests.
 - `$SUBMISSION_DIR`: De directory waar de indiening van de student geïnstalleerd wordt. Bij de standaard image wordt deze directory automatisch gekopiëerd naar de homedirectory.
 - `$TESTS_DIR`: De directory waar de automatische tests geïnstalleerd worden. Bij de standaard image wordt de inhoud van deze directory automatisch gekopiëerd naar de homedirectory.
 
-### Feedback geven
+#### Feedback geven
 
 Je kan aangeven dat een test geslaagd is door een lijn te schrijven naar het bestand `$CORRECT`, en dat een test niet geslaagd is door een lijn te schrijven naar `$FAILED`. De inhoud van deze bestanden wordt na het uivoeren van de container uitgelezen en opgeslagen in onze databank. Deze bestanden hebben geen invloed op de status van de indiening.
 
@@ -90,11 +90,11 @@ De uiteindelijke status van een indiening hangt enkel af van de exit code van de
 
 Het is dus de verantwoordelijkheid van de lesgever om te programmeren welke voorwaarden moeten voldaan zijn om een indiening te accepteren.
 
-### Artifacts
+#### Artifacten
 
 Bestanden die naar `$ARTIFACT_DIR` geschreven worden, worden na afloop van de container beschikbaar gesteld voor studenten en lesgevers om te downloaden.
 
-### Zipbestanden
+#### Zipbestanden
 
 Het is mogelijk om een directorystructuur van testscripts te uploaden als zipbestand. Dit wordt automatisch uitgepakt.
 
@@ -102,7 +102,7 @@ Eventuele zipbestanden die ingediend worden door studenten worden niet uitgepakt
 
 ## Voorbeelden
 
-### Standaard image
+#### Standaard image
 
 Een voorbeeld waarbij de lesgever een testscript in python uploadt.
 
@@ -136,7 +136,7 @@ if failed:
     exit(int(os.environ['EXIT_TEST_FAILED']))
 ```
 
-### Eigen image
+#### Eigen image
 
 ```Dockerfile
 # Dockerfile
