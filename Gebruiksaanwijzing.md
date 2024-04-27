@@ -39,13 +39,13 @@ De standaard image zal de testscripts kopiëren naar de homedirectory van de con
 
 ## Eigen image
 
-Om een eigen image te bouwen, volstaat het om een bestand genaamd `Dockerfile` bij te voegen bij de andere testscripts. Deze image zal op onze server gebouwd worden met een commando ruwweg equivalent aan:
+Om een eigen image te bouwen, volstaat het om een bestand genaamd `Dockerfile` te uploaden samen met de testscripts. Een image zal op de server gebouwd worden met een commando ruwweg equivalent aan:
 
 ```bash
 docker build .
 ```
 
-waarbij alle geüploade bestanden zich in de huidige directory bevinden.
+waarbij alle geüploade bestanden zich in `.` bevinden.
 
 ## Programming interface
 
