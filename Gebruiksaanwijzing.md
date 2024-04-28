@@ -80,7 +80,7 @@ import os
 
 with open(os.environ['CORRECT'], 'w') as correct:
     # run first test...
-    correct.write("Eerste test geslaagd\n")
+    correct.write("First test succeeded\n")
 ```
 
 > [!IMPORTANT]
