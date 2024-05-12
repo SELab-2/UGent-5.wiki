@@ -137,7 +137,7 @@ if failed:
 
 #### Eigen image
 
-In dit voorbeeld gaan we ervan uit dat de lesgever tests uploadt met
+In dit voorbeeld uploadt een lesgever tests met
 de volgende structuur:
 
 ```
