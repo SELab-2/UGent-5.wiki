@@ -58,7 +58,6 @@ Bij het uivoeren van de tests kan je de volgende omgevingsvariabelen gebruiken:
 - `$EXIT_TEST_FAILED`: Een unieke exit code die je gebruikt om aan te geven dat de tests mislukt zijn.
 - `$ARTIFACT_DIR`: De directory waar gegenereerde artifacts naartoe kunnen geschreven worden als ze beschikbaar moeten gesteld worden na afloop van de automatische tests.
 - `$SUBMISSION_DIR`: De directory waar de indiening van de student geïnstalleerd wordt. Bij de standaard image wordt deze directory automatisch gekopiëerd naar de homedirectory.
-- `$TESTS_DIR`: De directory waar de automatische tests geïnstalleerd worden. Bij de standaard image wordt de inhoud van deze directory automatisch gekopiëerd naar de homedirectory.
 
 #### Feedback geven
 
@@ -96,7 +95,7 @@ Bestanden die naar `$ARTIFACT_DIR` geschreven worden, worden na afloop van de co
 
 #### Zipbestanden
 
-Het is mogelijk om een directorystructuur van testscripts te uploaden als zipbestand. Dit wordt automatisch uitgepakt.
+We raden aan om testscripts in een zipbestand te uploaden. Elk zipbestand wordt meteen automatisch uitgepakt.
 
 Eventuele zipbestanden die ingediend worden door studenten worden niet uitgepakt. Het is de verantwoordelijkheid van de lesgever om ze uit te pakken in de Docker container.
 
@@ -138,6 +137,20 @@ if failed:
 
 #### Eigen image
 
+In dit voorbeeld gaan we ervan uit dat de lesgever tests uploadt met
+de volgende structuur:
+
+```
+.
+├── Dockerfile
+├── entrypoint
+├── tests
+│      └── test1.py
+│      └── test2.py
+│      └── ...
+└── test.py
+```
+
 ```Dockerfile
 # Dockerfile
 FROM python:3
@@ -146,21 +159,22 @@ WORKDIR /home/runner
 
 # copy test scripts to docker image
 COPY entrypoint test.py ./
+COPY tests/ ./tests
 # ...
 
 RUN useradd -m runner
 RUN chown -R runner:runner /home/runner/
+RUN chmod +x ./entrypoint
 
 # install unavailable python module
 RUN pip install --no-cache-dir --upgrade obscure_python_module
 
-ENTRYPOINT ["/home/runner/entrypoint"]
+ENTRYPOINT ["./entrypoint"]
 ```
 
 ```bash
 # entrypoint
 #!/bin/sh
-cp -R "$TESTS_DIR"/* "$PWD"
 cp -R "$SUBMISSION_DIR" "$PWD"
 chmod a+wx "$ARTIFACT_DIR"
 chmod a+wx "$CORRECT"
