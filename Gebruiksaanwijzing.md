@@ -144,7 +144,9 @@ FROM python:3
 
 WORKDIR /home/runner
 
-COPY entrypoint .
+# copy test scripts to docker image
+COPY entrypoint test.py ./
+# ...
 
 RUN useradd -m runner
 RUN chown -R runner:runner /home/runner/
