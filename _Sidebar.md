@@ -1,6 +1,6 @@
 ## [Home](./Home)
 
-### [Gebruiksaanwijzing](./Gebruiksaanwijzing)
+### [Automatische testen](./Automatische-testen)
 
 ### [Standaard Docker image](./Standaard-image)
 
