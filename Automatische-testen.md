@@ -19,7 +19,7 @@ Als je voor het uitvoeren van de testscripts bijkomende programma's nodig hebt, 
 
 ## Standaard image
 
-Om de standaard image te gebruiken, upload je een of meerdere scripts bij of na het aanmaken van een project. De enige vereiste is dat er een bestand `run` aanwezig is. Dit bestand wordt automatisch aangeroepen en dient als entrypoint om eventuele andere testscripts te laten lopen.
+Om de standaard image te gebruiken, upload je een of meerdere scripts bij of na het aanmaken van een project. De enige vereiste is dat er een shell script genaamd `run` aanwezig is. Dit bestand wordt automatisch aangeroepen en dient als entrypoint om eventuele andere testscripts te laten lopen.
 
 Dit kan heel eenvoudig zijn. Om een testscript `test.py` te runnen, is de inhoud van `run` gewoon:
 
@@ -107,6 +107,7 @@ Een voorbeeld waarbij de lesgever een testscript in python uploadt.
 
 ```bash
 # run
+#!/bin/sh
 python test.py
 ```
 
