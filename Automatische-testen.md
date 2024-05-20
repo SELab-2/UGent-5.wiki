@@ -24,6 +24,7 @@ Om de standaard image te gebruiken, upload je een of meerdere scripts bij of na 
 Dit kan heel eenvoudig zijn. Om een testscript `test.py` te runnen, is de inhoud van `run` gewoon:
 
 ```bash
+#!/bin/sh
 python test.py
 ```
 
