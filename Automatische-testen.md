@@ -11,7 +11,7 @@ Als je voor het uitvoeren van de testscripts bijkomende programma's nodig hebt, 
 > [!IMPORTANT]
 > Installeer nooit programma's in een testscript. Dit zal namelijk elke keer opnieuw gebeuren wanneer het script wordt uitgevoerd. Installeer nodige tools in de Dockerfile. Een minimaal voorbeeld kan je [hier](#eigen-image-1) vinden.
 
-## Standaard image
+# Standaard image
 
 Om de standaard image te gebruiken, upload je een of meerdere scripts bij of na het aanmaken van een project. De enige vereiste is dat er een shell script genaamd `run` aanwezig is. Dit bestand wordt automatisch aangeroepen en dient als entrypoint om eventuele andere testscripts te laten lopen.
 
@@ -32,7 +32,7 @@ De standaard image zal de testscripts kopiëren naar de homedirectory van de con
 └── test.py
 ```
 
-## Eigen image
+# Eigen image
 
 Om een eigen image te bouwen, volstaat het om een bestand genaamd `Dockerfile` te uploaden samen met de testscripts. Een image zal op de server gebouwd worden met een commando ruwweg equivalent aan:
 
@@ -42,9 +42,9 @@ docker build .
 
 waarbij alle geüploade bestanden zich in `.` bevinden.
 
-## Programming interface
+# Programming interface
 
-#### Omgevingsvariabelen
+### Omgevingsvariabelen
 
 Bij het uivoeren van de tests kan je de volgende omgevingsvariabelen gebruiken:
 
@@ -54,7 +54,7 @@ Bij het uivoeren van de tests kan je de volgende omgevingsvariabelen gebruiken:
 - `$ARTIFACT_DIR`: De directory waar gegenereerde artifacts naartoe kunnen geschreven worden als ze beschikbaar moeten gesteld worden na afloop van de automatische tests.
 - `$SUBMISSION_DIR`: De directory waar de indiening van de student geïnstalleerd wordt. Bij de standaard image wordt deze directory automatisch gekopiëerd naar de homedirectory.
 
-#### Feedback geven
+### Feedback geven
 
 Je kan aangeven dat een test geslaagd is door een lijn te schrijven naar het bestand `$CORRECT`, en dat een test niet geslaagd is door een lijn te schrijven naar `$FAILED`. De inhoud van deze bestanden wordt na het uivoeren van de container uitgelezen en opgeslagen in onze databank. Deze bestanden hebben geen invloed op de status van de indiening.
 
@@ -84,19 +84,19 @@ De uiteindelijke status van een indiening hangt enkel af van de exit code van de
 
 Het is dus de verantwoordelijkheid van de lesgever om te programmeren welke voorwaarden moeten voldaan zijn om een indiening te accepteren.
 
-#### Artifacten
+### Artifacten
 
 Bestanden die naar `$ARTIFACT_DIR` geschreven worden, worden na afloop van de container beschikbaar gesteld voor studenten en lesgevers om te downloaden.
 
-#### Zipbestanden
+### Zipbestanden
 
 We raden aan om testscripts in een zipbestand te uploaden. Elk zipbestand wordt meteen automatisch uitgepakt.
 
 Eventuele zipbestanden die ingediend worden door studenten worden niet uitgepakt. Het is de verantwoordelijkheid van de lesgever om ze uit te pakken in de Docker container.
 
-## Voorbeelden
+# Voorbeelden
 
-#### Standaard image
+### Standaard image
 
 Een voorbeeld waarbij de lesgever een testscript in python uploadt.
 
@@ -131,7 +131,7 @@ if failed:
     exit(int(os.environ['EXIT_TEST_FAILED']))
 ```
 
-#### Eigen image
+### Eigen image
 
 In dit voorbeeld uploadt een lesgever tests met
 de volgende structuur:
