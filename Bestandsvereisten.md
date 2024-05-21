@@ -1,3 +1,2 @@
-# Vereiste en verboden bestanden
 
 ...
