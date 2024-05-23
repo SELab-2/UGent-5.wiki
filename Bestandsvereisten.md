@@ -1,4 +1,4 @@
-Zonder daarvoor automatische testscripts te moeten schrijven, kan je een aantal basisvereisten opstellen waaraan de indieningen voor je project moeten voldoen. Bij het aanmaken of aanpassen van een project kan je een aantal regels opstellen die aangeven welke bestanden verplicht of verboden zijn.
+Zonder daarvoor [automatische testscripts](https://github.com/SELab-2/UGent-5/wiki/Automatische-testen) te moeten schrijven, kan je een aantal basisvereisten opstellen waaraan de indieningen voor je project moeten voldoen. Bij het aanmaken of aanpassen van een project kan je een aantal regels opstellen die aangeven welke bestanden verplicht of verboden zijn.
 
 Een verplichte regel is voldaan wanneer er ten minste één bestand matcht met de regel. Een verboden regel is voldaan wanneer geen enkel bestand in de indiening matcht met de regel. Regels worden ook toegepast op de inhoud van ingediende zip-bestanden.
 
