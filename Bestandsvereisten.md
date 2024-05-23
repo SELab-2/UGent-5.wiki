@@ -37,9 +37,9 @@ De student mag geen bestanden indienen met een enkele letter als bestandsextensi
 *.?
 ```
 
-De student moet op zijn minst één bestand `antwoord_x.txt` indienen, waarbij `x` een getal is van 1 tot 5.
+De student moet op zijn minst één bestand `antwoord_nx.txt` indienen, waarbij `x` een getal is van 1 tot 5, en `n` een letter van a t.e.m. d.
 ```sh
 # verplicht
-antwoord_[12345].txt
+antwoord_[1-5][a-d].txt
 ```
 
