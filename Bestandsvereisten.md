@@ -9,6 +9,8 @@ Deze regels ondersteunen filename expansion en worden ook toegepast op de inhoud
 |`[abc]`  | Matcht één karakter in `abc`         |
 |`[!abc]` | Matcht één karakter niet in `abc`    |
 
+Een verplichte regel is voldaan wanneer er ten minste één bestand voldoet aan de regel (bv. er moet een verslag `verslag.pdf` aanwezig zijn). Een verboden regel is voldaan wanneer geen enkel bestand in de indiening matcht met de regel (bv. er mag geen enkel gecompileerd bestand aanwezig zijn).
+
 ## Enkele voorbeelden
 
 De student moet een bestand `submission.py` indienen.
