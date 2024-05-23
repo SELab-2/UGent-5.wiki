@@ -14,28 +14,31 @@ De volgende patronen worden ondersteund:
 ## Enkele voorbeelden
 
 De student moet een bestand `submission.py` indienen.
-
-```
+```sh
 # verplicht
 submission.py
 ```
 
 De student moet een verslag indienen in de subfolder `extra`.
-
-```
+```sh
 # verplicht
 extra/*.pdf
 ```
 
 De student mag geen gecompileerde bestanden indienen in een Java-project.
-
-```
+```sh
 # verboden
 *.class
 ```
 
-De student moet op zijn minst één bestand `antwoord_x.txt` indienen, waarbij `x` een getal is van 1 tot 5.
+De student mag geen bestanden indienen met een enkele letter als bestandsextensie (bv. `out.o`)
+```sh
+# verboden
+*.?
 ```
+
+De student moet op zijn minst één bestand `antwoord_x.txt` indienen, waarbij `x` een getal is van 1 tot 5.
+```sh
 # verplicht
 antwoord_[12345].txt
 ```
