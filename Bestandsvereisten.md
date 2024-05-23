@@ -8,8 +8,8 @@ We moedigen aan om filename expansion te gebruiken. De volgende patronen worden 
 |---------|--------------------------------------|
 |`*`      | Matcht alles                         |
 |`?`      | Matcht één karakter                  |
-|`[abc]`  | Matcht één karakter in `abc`         |
-|`[!abc]` | Matcht één karakter niet in `abc`    |
+|`[seq]`  | Matcht één karakter in `seq`         |
+|`[!seq]` | Matcht één karakter niet in `seq`    |
 
 ## Enkele voorbeelden
 
