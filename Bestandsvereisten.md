@@ -7,9 +7,9 @@ De volgende patronen worden ondersteund:
 | Patroon | Betekenis                            |
 |---------|--------------------------------------|
 |`*`      | Matcht alles                         |
-|`?`      | Matcht eender welk enkel karakter    |
-|`[abc]`  | Matcht een karakter in `abc`         |
-|`[!abc]` | Matcht een karakter niet in `abc`    |
+|`?`      | Matcht één karakter                  |
+|`[abc]`  | Matcht één karakter in `abc`         |
+|`[!abc]` | Matcht één karakter niet in `abc`    |
 
 ## Enkele voorbeelden
 
