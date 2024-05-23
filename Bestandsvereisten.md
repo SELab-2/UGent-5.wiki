@@ -8,8 +8,8 @@ De volgende patronen worden ondersteund:
 |---------|--------------------------------------|
 |`*`      | Matcht alles                         |
 |`?`      | Matcht eender welk enkel karakter    |
-|`[abc]`  | Matcht eender welk karakter in `abc` |
-|`[!abc]` | Matcht elk karakter niet in `abc`    |
+|`[abc]`  | Matcht een karakter in `abc`         |
+|`[!abc]` | Matcht een karakter niet in `abc`    |
 
 ## Enkele voorbeelden
 
@@ -34,4 +34,9 @@ De student mag geen gecompileerde bestanden indienen in een Java-project.
 *.class
 ```
 
+De student moet op zijn minst één bestand `antwoord_x.txt` indienen, waarbij `x` een getal is van 1 tot 5.
+```
+# verplicht
+antwoord_[12345].txt
+```
 
