@@ -1,5 +1,7 @@
 Zonder daarvoor automatische testscripts te moeten schrijven, kan je een aantal basisvereisten opstellen waaraan de indieningen voor je project moeten voldoen. Bij het aanmaken of aanpassen van een project kan je een aantal regels opstellen die aangeven welke bestanden verplicht of verboden zijn.
 
+Een verplichte regel is voldaan wanneer er ten minste één bestand matcht met de regel. Een verboden regel is voldaan wanneer geen enkel bestand in de indiening matcht met de regel.
+
 Deze regels ondersteunen filename expansion en worden ook toegepast op de inhoud van ingediende zip-bestanden. De volgende patronen worden ondersteund:
 
 | Patroon | Betekenis                            |
@@ -8,8 +10,6 @@ Deze regels ondersteunen filename expansion en worden ook toegepast op de inhoud
 |`?`      | Matcht één karakter                  |
 |`[abc]`  | Matcht één karakter in `abc`         |
 |`[!abc]` | Matcht één karakter niet in `abc`    |
-
-Een verplichte regel is voldaan wanneer er ten minste één bestand matcht met de regel. Een verboden regel is voldaan wanneer geen enkel bestand in de indiening matcht met de regel.
 
 ## Enkele voorbeelden
 
