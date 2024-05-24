@@ -88,6 +88,9 @@ Het is dus de verantwoordelijkheid van de lesgever om te programmeren welke voor
 
 Bestanden die naar `$ARTIFACT_DIR` geschreven worden, worden na afloop van de container beschikbaar gesteld voor studenten en lesgevers om te downloaden.
 
+> [!WARNING]
+> Artifacten worden gegenereerd en opgeslagen op de server. De nodige backend endpoints zijn ook voorzien, maar zijn nog niet beschikbaar in de webapplicatie. Het is dus niet mogelijk om gegenereerde artifacten op te vragen via de frontend.
+
 ### Zipbestanden
 
 We raden aan om testscripts in een zipbestand te uploaden. Elk zipbestand wordt meteen automatisch uitgepakt.
